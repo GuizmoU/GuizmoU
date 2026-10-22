@@ -1,5 +1,3 @@
 - 👋 Hi, I’m @GuizmoU
-- 👀 I’m interested in programming
-- got experience with game dev
-- I currently do web dev
-- I also learned some machine learning (espacially deep learning)
+- 👀 I’m an EPFL Student in communication systems, my main languages are java and python
+- I am current learning about machine learning (deep learning, ...) which is my main interest
