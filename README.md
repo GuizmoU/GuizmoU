@@ -1,3 +1,3 @@
-- 👋 Hi, I’m @GuizmoU
+- 👋 Hi, I’m Massimo
 - 👀 I’m an EPFL Student in communication systems, my main languages are java and python
 - I am currently learning about machine learning (deep learning, ...) which is my main interest
